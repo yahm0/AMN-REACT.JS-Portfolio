@@ -18,7 +18,7 @@ function AboutMe() {
           <section className='about-me-card'>
             <h1 className='about-me-name'>Adam Nuccio</h1>
             <p className='tagline'>
-              Cloud Architecture | Data Engineering | Applied Mathematics
+              Data Engineering | Analytics | Applied Mathematics
             </p>
             <p className='contact-email'>
               <a href={CONTACT_MAILTO}>{CONTACT_EMAIL}</a>
@@ -26,12 +26,24 @@ function AboutMe() {
 
             <p>
               I blend mathematical rigor with IT leadership to build scalable,
-              data-driven systems. My work draws on a B.S. in Mathematics
-              (Computational &amp; Applied) from the University of South
-              Florida, with a concentration in Discrete Math and Cryptography.
+              data-driven systems. I&apos;m completing a B.S. in Mathematics
+              (Computational &amp; Applied) at the University of South Florida,
+              with a concentration in Discrete Math and Cryptography, finishing
+              in May 2027.
             </p>
 
-            <h3>Executive Impact</h3>
+            <h3>Experience</h3>
+
+            <h4>Terminal Software</h4>
+            <p>
+              I founded Terminal Software, an independent game studio, and built
+              its technology and operations. I calibrated ArmHustle&apos;s four
+              difficulty tiers to within about one point of their target win
+              rates, using a Monte Carlo match simulator in C# run over 2,000
+              seeded matches per tier. I also designed the player stats backend
+              on Firebase and coordinate a rotating group of 1099 contractors
+              across design, art and operations.
+            </p>
 
             <h4>Infrastructure &amp; Operations</h4>
             <p>
@@ -42,9 +54,8 @@ function AboutMe() {
               ERP-to-Power BI pipelines, and improved user satisfaction by 50%
               via HubSpot CRM and automated help desk workflows. I also
               implemented an ELK observability stack, Intune device management,
-              and Azure AD RBAC, and migrated legacy PBX to RingCentral VoIP. In
-              total, I had 10 direct reports over my time at Stan Weaver &amp;
-              Company.
+              and Azure AD RBAC, and migrated legacy PBX to RingCentral VoIP. I
+              led up to 6 direct reports at a time, and 10 over the role.
             </p>
 
             <h4>Cloud Engineering &amp; Consulting</h4>
