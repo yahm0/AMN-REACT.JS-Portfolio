@@ -86,17 +86,18 @@ function AboutMe() {
           <h3>Disciplines</h3>
           <div className='grid-layout'>
             <div className='discipline'>
-              <h4>Cloud Architecture</h4>
+              <h4>Data Engineering</h4>
               <p>
-                Designing and deploying scalable cloud-native solutions across
-                AWS and Azure, from hybrid infrastructure to microservices.
+                Building ETL pipelines and data platforms on AWS, Azure and
+                Google Cloud, and tuning query performance so data arrives clean
+                and on time.
               </p>
             </div>
             <div className='discipline'>
-              <h4>Data Engineering</h4>
+              <h4>Analytics</h4>
               <p>
-                Building ETL pipelines, optimizing query performance, and
-                transforming raw data into actionable business intelligence.
+                Turning raw data into reporting and decisions, from ERP-to-Power
+                BI dashboards to Monte Carlo simulation.
               </p>
             </div>
             <div className='discipline'>
