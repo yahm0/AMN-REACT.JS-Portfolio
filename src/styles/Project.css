@@ -97,7 +97,6 @@
 
 @media (max-width: 768px) {
   .project {
-    min-height: 350px;
     padding: 1.25rem;
   }
   .project h3 {
@@ -125,7 +124,6 @@
 
 @media (max-width: 480px) {
   .project {
-    min-height: 300px;
     padding: 0.875rem;
   }
   .project h3 {
