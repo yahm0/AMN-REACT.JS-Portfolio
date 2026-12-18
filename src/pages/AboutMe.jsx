@@ -76,7 +76,7 @@ function AboutMe() {
 
             <h3>Technical Foundation</h3>
             <p>
-              A decade in U.S. Navy aviation maintenance and enterprise network
+              Years in U.S. Navy aviation maintenance and enterprise network
               engineering sharpened my ability to diagnose complex systems under
               pressure. That operational discipline now drives how I apply
               discrete mathematics and cryptography to build secure, resilient
@@ -100,10 +100,9 @@ function AboutMe() {
             <div className='discipline'>
               <h4>Statistical Modeling</h4>
               <p>
-                Building probabilistic models for risk, forecasting and
-                validation, from Monte Carlo checks of cost, latency and error
-                rates before launch to Markov chains that predict long-run
-                behavior.
+                Building probabilistic models for risk and validation, from
+                Monte Carlo checks of cost, latency and error rates before
+                launch to Markov chain models of long-run behavior.
               </p>
             </div>
             <div className='discipline'>
