@@ -5,10 +5,10 @@
   padding: 1rem 2rem;
   background-color: #fff;
   color: #333;
-  position: fixed;
+  /* sticky, not fixed: it keeps its height in the flow, so content always starts below it */
+  position: sticky;
   top: 0;
-  left: 0;
-  width: 100%;
+  box-sizing: border-box;
   z-index: 1000;
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
   font-family: 'Lato', 'Helvetica Neue', sans-serif;
@@ -116,11 +116,6 @@ nav ul li a:hover::before,
 nav ul li a.active::before {
   width: 100%;
   left: 0;
-}
-
-body,
-.main-content {
-  padding-top: 70px;
 }
 
 @media (max-width: 768px) {

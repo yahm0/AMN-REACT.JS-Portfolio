@@ -11,6 +11,8 @@ const Resume = lazy(() => import('./pages/Resume'));
 const App = () => {
   return (
     <Router>
+      <Header />
+
       <div className='App'>
         <div className='background-container'>
           <img
@@ -19,8 +21,6 @@ const App = () => {
             className='background-image'
           />
         </div>
-
-        <Header />
 
         <main>
           <Suspense fallback={<div className='loading'>Loading...</div>}>
