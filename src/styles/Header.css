@@ -101,23 +101,6 @@ nav ul li a.active {
   font-weight: 600;
 }
 
-nav ul li a::before {
-  content: '';
-  position: absolute;
-  bottom: -4px;
-  left: 50%;
-  width: 0;
-  height: 1.5px;
-  background-color: #1a1a1a;
-  transition: width 0.3s ease, left 0.3s ease;
-}
-
-nav ul li a:hover::before,
-nav ul li a.active::before {
-  width: 100%;
-  left: 0;
-}
-
 body,
 .main-content {
   padding-top: 70px;

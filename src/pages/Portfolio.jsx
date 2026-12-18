@@ -8,21 +8,19 @@ const categories = [
     projects: [
       {
         title: 'Atlas Ingest',
-        repoLink: 'https://github.com/yahm0/Atlas-Ingest',
         description:
           'Serverless AWS pipeline that ingests SEC filings and transforms them into structured, searchable knowledge using Textract, Comprehend, and Bedrock.',
       },
       {
         title: 'Lyra Insight',
-        repoLink: 'https://github.com/yahm0/Lyra-Insight',
         description:
-          'Advanced RAG system with fine-tuned models for business analytics, featuring Hugging Face integrations, vector embeddings, and intelligent document processing.',
+          'RAG layer over the filings from Atlas Ingest: cited Q&A and summaries with Bedrock, hybrid search with re-ranking, and FinBERT sentiment scoring.',
       },
       {
         title: 'Infrastructure as Code',
         repoLink: 'https://github.com/yahm0/Infrastructure-as-Code-Example',
         description:
-          'Demonstrates IaC principles using AWS CDK and CloudFormation for automated infrastructure deployment.',
+          'Terraform for a secure AWS environment (private VPC, PostgreSQL RDS, IAM roles, encrypted S3) across dev, staging and prod, with drift detection in GitHub Actions.',
       },
       {
         title: 'Invoice Tracker Automation',
@@ -43,10 +41,10 @@ const categories = [
           'Performance-optimized personal portfolio built with React 18, React Router, and code splitting. Deployed on Netlify.',
       },
       {
-        title: 'Terminal Softwares Webapp',
+        title: 'Terminal Software Website',
         deployedLink: 'https://terminalsoftware.gg',
         description:
-          'Professional website for Terminal Software showcasing software development services.',
+          'Website for Terminal Software, an independent game studio, and its first game, ArmHustle.',
       },
       {
         title: 'Book Search Engine',
