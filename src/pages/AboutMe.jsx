@@ -11,14 +11,14 @@ function AboutMe() {
           <section className='about-me-header'>
             <img
               src='/assets/imgs/AMNHS.jpg'
-              alt='Developer'
+              alt='Adam Nuccio'
               className='profile-picture w-32 h-32 md:w-48 md:h-48 object-cover rounded-full'
             />
           </section>
           <section className='about-me-card'>
             <h1 className='about-me-name'>Adam Nuccio</h1>
             <p className='tagline'>
-              Data Engineering | Analytics | Applied Mathematics
+              Data Engineering | Statistical Modeling | Applied Mathematics
             </p>
             <p className='contact-email'>
               <a href={CONTACT_MAILTO}>{CONTACT_EMAIL}</a>
@@ -47,15 +47,17 @@ function AboutMe() {
 
             <h4>Infrastructure &amp; Operations</h4>
             <p>
-              As Director of IT at Stan Weaver &amp; Company, I managed a $1M+
-              budget and led the Cors-Air merger integration, migrating 200+
-              users to a shared hybrid domain. I built two on-premises data
-              centers with Azure hybrid cloud, cut query times by 60% through
-              ERP-to-Power BI pipelines, and improved user satisfaction by 50%
-              via HubSpot CRM and automated help desk workflows. I also
-              implemented an ELK observability stack, Intune device management,
-              and Azure AD RBAC, and migrated legacy PBX to RingCentral VoIP. I
-              led up to 6 direct reports at a time, and 10 over the role.
+              As Director of IT at Stan Weaver &amp; Company, I built the IT
+              department from the ground up and managed a $1M+ annual budget. I
+              led the Cors-Air merger integration, consolidating 200+ user
+              accounts for 40+ employees into one hybrid domain in an overnight
+              cutover. I built two data centers with Azure hybrid cloud and the
+              company&apos;s first CRM, help desk and knowledge base, raising
+              uptime from 95% to 99.999%, and cut report query times by 60%
+              through ERP-to-Power BI pipelines. I also implemented an ELK
+              observability stack, Intune device management, and Azure AD RBAC,
+              and migrated legacy PBX to RingCentral VoIP. I led up to 6 direct
+              reports at a time, and 10 over the role.
             </p>
 
             <h4>Cloud Engineering &amp; Consulting</h4>
@@ -63,11 +65,13 @@ function AboutMe() {
               As founder of Green Pipe Analytics, I reduced client
               infrastructure costs by 30% and deployment times by 40% through
               cloud-native frameworks and microservices. As an AWS ProServe
-              Cloud Consultant intern, I built a serverless document
-              intelligence pipeline using Textract, Comprehend, and Bedrock
-              Agents delivering 80% faster compliance answers, architected a
-              DynamoDB data lake with Athena at 99.99% availability, and
-              automated GDPR workflows with CloudFormation.
+              Cloud Consultant intern, I built a retrieval system over NIOSH
+              safety guidance on Textract, Comprehend, and Bedrock that answers
+              compliance questions 80% faster, and designed a DynamoDB and
+              Athena data lake for 99.99% availability that cut query times by
+              30%. I validated cost and resilience before launch with Monte
+              Carlo simulations of request volume, run time, latency and error
+              rates, and automated GDPR workflows with CloudFormation.
             </p>
 
             <h3>Technical Foundation</h3>
@@ -94,10 +98,12 @@ function AboutMe() {
               </p>
             </div>
             <div className='discipline'>
-              <h4>Analytics</h4>
+              <h4>Statistical Modeling</h4>
               <p>
-                Turning raw data into reporting and decisions, from ERP-to-Power
-                BI dashboards to Monte Carlo simulation.
+                Building probabilistic models for risk, forecasting and
+                validation, from Monte Carlo checks of cost, latency and error
+                rates before launch to Markov chains that predict long-run
+                behavior.
               </p>
             </div>
             <div className='discipline'>
