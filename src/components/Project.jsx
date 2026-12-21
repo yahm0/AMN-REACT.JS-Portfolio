@@ -1,7 +1,14 @@
 import React from 'react';
 import '../styles/Project.css';
 
-function Project({ title, image, deployedLink, repoLink, description }) {
+function Project({
+  title,
+  image,
+  deployedLink,
+  paperLink,
+  repoLink,
+  description,
+}) {
   return (
     <div className='project'>
       {image && <img src={image} alt={title} loading='lazy' />}
@@ -11,6 +18,11 @@ function Project({ title, image, deployedLink, repoLink, description }) {
         {deployedLink && (
           <a href={deployedLink} target='_blank' rel='noopener noreferrer'>
             View Site
+          </a>
+        )}
+        {paperLink && (
+          <a href={paperLink} target='_blank' rel='noopener noreferrer'>
+            Read the Paper
           </a>
         )}
         {repoLink && (

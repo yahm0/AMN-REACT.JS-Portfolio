@@ -103,7 +103,7 @@ public/
 | Path | Page | Description |
 |------|------|-------------|
 | `/` | AboutMe | Professional bio, disciplines grid |
-| `/portfolio` | Portfolio | Projects grouped by Cloud Engineering, Web Dev, Mathematics |
+| `/portfolio` | Portfolio | Projects grouped by Cloud and Data Engineering, Mathematics and Modeling, Web Development |
 | `/resume` | Resume | Embedded PDF viewer with download link |
 
 ## Deployment
