@@ -63,10 +63,10 @@ const categories = [
           'Terraform for a secure AWS environment (private VPC, RDS database, IAM roles, encrypted S3) across dev, staging and prod.',
       },
       {
-        title: 'Serverless SEC Filings Pipeline (in progress)',
+        title: 'Serverless SEC Filings Pipeline',
         repoLink: 'https://github.com/yahm0/Serverless-SEC-Filings-Pipeline',
         description:
-          'AWS pipeline that collects and processes SEC filings, defined in Python with AWS CDK. The infrastructure code, file validation and text-extraction trigger are written. The AI processing steps are not built yet.',
+          'AWS pipeline designed to collect and process SEC filings, defined in Python with AWS CDK. The infrastructure code, file validation and text-extraction trigger are written. The filing download and AI processing steps are not built yet.',
       },
     ],
   },
@@ -89,7 +89,6 @@ const categories = [
       {
         title: 'ArmHustle',
         deployedLink: 'https://armhustle.gg',
-        repoLink: 'https://github.com/Terminal-Software/armhustle-site',
         description:
           'One-page site for ArmHustle, an arcade arm wrestling roguelike coming to Android, iOS and Steam.',
       },
