@@ -89,9 +89,9 @@ const categories = [
       {
         title: 'ArmHustle (coming soon)',
         deployedLink: 'https://armhustle.gg',
-        repoLink: 'https://github.com/yahm0/armhustle-site',
+        repoLink: 'https://github.com/Terminal-Software/armhustle',
         description:
-          'One-page site for ArmHustle, an arcade arm wrestling roguelike coming to Android, iOS and Steam.',
+          'Arcade arm wrestling roguelike from Terminal Software, coming to Android, iOS and Steam.',
       },
     ],
   },
