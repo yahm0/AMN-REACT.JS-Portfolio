@@ -66,7 +66,7 @@ const categories = [
         title: 'Serverless SEC Filings Pipeline',
         repoLink: 'https://github.com/yahm0/Serverless-SEC-Filings-Pipeline',
         description:
-          'AWS pipeline that collects and processes SEC filings, defined in Python with AWS CDK. The infrastructure code, file validation and text-extraction trigger are written. The AI processing steps are not built yet.',
+          'AWS pipeline designed to collect and process SEC filings, defined in Python with AWS CDK. The infrastructure code, file validation and text-extraction trigger are written. The filing download and AI processing steps are not built yet.',
       },
     ],
   },
