@@ -10,7 +10,7 @@ const categories = [
         title: 'Quant Options Decision Engine',
         repoLink: 'https://github.com/yahm0/quant-options-decision-engine',
         description:
-          'Estimates whether an options spread has positive expected value under its own model, after trading costs, using Black-Scholes-Merton pricing and Monte Carlo simulation. In progress: not yet backtested on market history. Python.',
+          'Estimates whether an options spread has positive expected value under its own model, after trading costs, using Black-Scholes-Merton pricing and Monte Carlo simulation.',
       },
       {
         title: 'Selling a Decaying Asset: A Markov Stopping Rule',
