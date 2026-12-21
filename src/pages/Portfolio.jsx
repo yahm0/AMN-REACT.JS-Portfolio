@@ -87,7 +87,7 @@ const categories = [
           'Website for Terminal Software, an independent game studio, and its first game, ArmHustle.',
       },
       {
-        title: 'ArmHustle (coming soon)',
+        title: 'ArmHustle',
         deployedLink: 'https://armhustle.gg',
         repoLink: 'https://github.com/Terminal-Software/armhustle-site',
         description:
