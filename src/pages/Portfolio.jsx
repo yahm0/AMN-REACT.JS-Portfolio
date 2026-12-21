@@ -69,10 +69,10 @@ const categories = [
           'Terraform for a secure AWS environment (private VPC, RDS database, IAM roles, encrypted S3) across dev, staging and prod.',
       },
       {
-        title: 'Atlas Ingest (in progress)',
-        repoLink: 'https://github.com/yahm0/Atlas-Ingest',
+        title: 'Serverless SEC Filings Pipeline (in progress)',
+        repoLink: 'https://github.com/yahm0/Serverless-SEC-Filings-Pipeline',
         description:
-          'Serverless AWS pipeline for SEC filings, defined in Python with AWS CDK. The infrastructure code, file validation and text-extraction trigger are written. The AI processing steps are not built yet.',
+          'AWS pipeline that collects and processes SEC filings, defined in Python with AWS CDK. The infrastructure code, file validation and text-extraction trigger are written. The AI processing steps are not built yet.',
       },
     ],
   },
