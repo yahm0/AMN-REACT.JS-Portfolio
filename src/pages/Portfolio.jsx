@@ -45,12 +45,6 @@ const categories = [
         description:
           'Explores how Bezier curves and linear transformations define digital type, bridging applied mathematics and computational design.',
       },
-      {
-        title: 'Linear Transformations Report',
-        repoLink: 'https://github.com/yahm0/linear-transformations-report',
-        description:
-          'Illustrated LaTeX report exploring linear transformations with custom theorem environments and MATLAB visualizations.',
-      },
     ],
   },
   {
