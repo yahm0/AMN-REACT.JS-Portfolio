@@ -4,33 +4,6 @@ import '../styles/Portfolio.css';
 
 const categories = [
   {
-    label: 'Cloud and Data Engineering',
-    projects: [
-      {
-        title: 'Invoice Tracker Automation',
-        repoLink: 'https://github.com/yahm0/InvoiceTrackerAutomation',
-        description:
-          'Google Apps Script that reads invoice emails, extracts the number, amount and currency from the text or PDF, and logs them to a Google Sheet. Handles duplicates, retries and untrusted input, with automated tests.',
-      },
-      {
-        title: 'Infrastructure as Code',
-        repoLink: 'https://github.com/yahm0/Infrastructure-as-Code-Example',
-        description:
-          'Terraform for a secure AWS environment (private VPC, RDS database, IAM roles, encrypted S3) across dev, staging and prod.',
-      },
-      {
-        title: 'Atlas Ingest (in progress)',
-        description:
-          'Serverless AWS pipeline for SEC filings. The infrastructure code, file validation and text-extraction trigger are written. The AI processing steps are not built yet.',
-      },
-      {
-        title: 'Lyra Insight (in progress)',
-        description:
-          'Question answering over SEC filings. The AWS infrastructure is defined in CDK. The search and answer code is not built yet.',
-      },
-    ],
-  },
-  {
     label: 'Mathematics and Modeling',
     projects: [
       {
@@ -62,7 +35,24 @@ const categories = [
         title: 'Linear Transformations Report',
         repoLink: 'https://github.com/yahm0/linear-transformations-report',
         description:
-          '27-page LaTeX report exploring linear transformations with custom theorem environments and MATLAB visualizations.',
+          'Illustrated LaTeX report exploring linear transformations with custom theorem environments and MATLAB visualizations.',
+      },
+    ],
+  },
+  {
+    label: 'Cloud and Data Engineering',
+    projects: [
+      {
+        title: 'Invoice Tracker Automation',
+        repoLink: 'https://github.com/yahm0/InvoiceTrackerAutomation',
+        description:
+          'Google Apps Script that reads invoice emails, extracts the number, amount and currency from the text or PDF, and logs them to a Google Sheet. Handles duplicates, retries and untrusted input, with automated tests.',
+      },
+      {
+        title: 'Infrastructure as Code',
+        repoLink: 'https://github.com/yahm0/Infrastructure-as-Code-Example',
+        description:
+          'Terraform for a secure AWS environment (private VPC, RDS database, IAM roles, encrypted S3) across dev, staging and prod.',
       },
     ],
   },
@@ -70,23 +60,10 @@ const categories = [
     label: 'Web Development',
     projects: [
       {
-        title: 'React Portfolio',
-        deployedLink: 'https://adamnuccio.com',
-        repoLink: 'https://github.com/yahm0/AMN-REACT.JS-Portfolio',
-        description:
-          'Performance-optimized personal portfolio built with React 18, React Router, and code splitting. Deployed on Netlify.',
-      },
-      {
         title: 'Terminal Software Website',
         deployedLink: 'https://terminalsoftware.gg',
         description:
           'Website for Terminal Software, an independent game studio, and its first game, ArmHustle.',
-      },
-      {
-        title: 'Book Search Engine',
-        repoLink: 'https://github.com/yahm0/Book-Search-Engine-And-Manager',
-        description:
-          'Full-stack app for searching and managing books with Google Books API integration and user authentication.',
       },
     ],
   },
