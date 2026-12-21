@@ -36,7 +36,7 @@ const categories = [
           'https://github.com/yahm0/many-time-pad/blob/main/paper/many-time-pad.pdf',
         repoLink: 'https://github.com/yahm0/many-time-pad',
         description:
-          'A one-time pad is unbreakable only if its key is never reused. Recovers a 26-byte key that was used eleven times, and proves what a reused key gives away. Maple.',
+          'A many-time pad is a one-time pad whose key gets reused, which makes it breakable. Recovers a 26-byte key that was used eleven times, and proves what the reuse gives away. Maple.',
       },
       {
         title: 'Geometry of Bezier Curves in Typography',
@@ -87,7 +87,7 @@ const categories = [
           'Website for Terminal Software, an independent game studio, and its first game, ArmHustle.',
       },
       {
-        title: 'ArmHustle (coming soon)',
+        title: 'ArmHustle',
         deployedLink: 'https://armhustle.gg',
         repoLink: 'https://github.com/Terminal-Software/armhustle-site',
         description:
