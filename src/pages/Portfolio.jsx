@@ -7,6 +7,12 @@ const categories = [
     label: 'Mathematics and Modeling',
     projects: [
       {
+        title: 'Quant Options Decision Engine',
+        repoLink: 'https://github.com/yahm0/quant-options-decision-engine',
+        description:
+          'Tests whether an options trade still has positive expected value after real costs, using Black-Scholes-Merton pricing and Monte Carlo simulation. Any failed check means no trade. Not yet backtested on market history. Python.',
+      },
+      {
         title: 'Selling a Decaying Asset: A Markov Stopping Rule',
         paperLink:
           'https://github.com/yahm0/Selling-a-Decaying-Asset-A-Markov-Stopping-Rule/blob/main/paper/markov-stopping.pdf',
@@ -23,6 +29,14 @@ const categories = [
           'https://github.com/yahm0/Modeling-DNA-Evolution-as-a-Markov-Chain',
         description:
           'The Jukes-Cantor model of DNA change: exact convergence time, an estimate of the time separating two sequences, and a simulation of when that estimate fails. Julia.',
+      },
+      {
+        title: 'Breaking a Many-Time Pad',
+        paperLink:
+          'https://github.com/yahm0/many-time-pad/blob/main/paper/many-time-pad.pdf',
+        repoLink: 'https://github.com/yahm0/many-time-pad',
+        description:
+          'A one-time pad is unbreakable only if its key is never reused. Recovers a 26-byte key that was used eleven times, and proves what a reused key gives away. Maple.',
       },
       {
         title: 'Geometry of Bezier Curves in Typography',
@@ -54,6 +68,12 @@ const categories = [
         description:
           'Terraform for a secure AWS environment (private VPC, RDS database, IAM roles, encrypted S3) across dev, staging and prod.',
       },
+      {
+        title: 'Atlas Ingest (in progress)',
+        repoLink: 'https://github.com/yahm0/Atlas-Ingest',
+        description:
+          'Serverless AWS pipeline for SEC filings, defined in Python with AWS CDK. The infrastructure code, file validation and text-extraction trigger are written. The AI processing steps are not built yet.',
+      },
     ],
   },
   {
@@ -71,6 +91,13 @@ const categories = [
         deployedLink: 'https://terminalsoftware.gg',
         description:
           'Website for Terminal Software, an independent game studio, and its first game, ArmHustle.',
+      },
+      {
+        title: 'ArmHustle (coming soon)',
+        deployedLink: 'https://armhustle.gg',
+        repoLink: 'https://github.com/yahm0/armhustle-site',
+        description:
+          'One-page site for ArmHustle, an arcade arm wrestling roguelike coming to Android, iOS and Steam.',
       },
     ],
   },
