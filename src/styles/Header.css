@@ -110,10 +110,33 @@ nav ul li a.active::before {
 @media (max-width: 768px) {
   .header {
     flex-direction: column;
-    padding: 1rem;
+    padding: 0.5rem 1rem;
   }
-  .header h1 {
-    margin-bottom: 0.75rem;
+  /* The header stays on screen, so keep it to two short rows on small screens. */
+  .logo-section {
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+  }
+  .logo-button {
+    font-size: 1.4rem;
+  }
+  .logo-text {
+    font-size: 1em;
+  }
+  .nav-container {
+    width: 100%;
+  }
+  .nav-container nav {
+    padding: 0;
+    box-shadow: none;
+  }
+  .nav-container nav ul {
+    flex-wrap: nowrap;
+    padding: 0;
+  }
+  .nav-container nav ul li {
+    padding: 0;
   }
   nav {
     padding-right: 0;
