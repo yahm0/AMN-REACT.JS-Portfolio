@@ -146,3 +146,28 @@
     border-radius: 4px 4px 0 0;
   }
 }
+
+/* Last in the file, so linked emblems override the button look of .project a */
+.project-stores {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.project .project-stores > * {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  margin: 0;
+  padding: 0;
+  font-size: 1.6rem;
+  color: #666;
+  background: none;
+}
+
+.project .project-stores > a:hover {
+  color: #1a1a1a;
+  background: none;
+}

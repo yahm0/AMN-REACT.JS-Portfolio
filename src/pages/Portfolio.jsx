@@ -101,6 +101,8 @@ const categories = [
         title: 'ArmHustle',
         description:
           'Arcade arm wrestling roguelike that applies mathematical models to graphics and gameplay: lattice math in the pixel art, and Markov chain and Monte Carlo models that tune the difficulty. Built in Unity and C#.',
+        // Put a store page URL in place of null to turn that emblem into a link.
+        stores: { Android: null, iOS: null, Steam: null },
       },
     ],
   },
