@@ -1,5 +1,8 @@
 import React from 'react';
+import { FaAndroid, FaApple } from 'react-icons/fa';
 import '../styles/Project.css';
+
+const storeIcons = { Android: FaAndroid, iOS: FaApple };
 
 function Project({
   title,
@@ -8,6 +11,7 @@ function Project({
   paperLink,
   repoLink,
   description,
+  stores,
 }) {
   return (
     <div className='project'>
@@ -29,6 +33,28 @@ function Project({
           <a href={repoLink} target='_blank' rel='noopener noreferrer'>
             View Repository
           </a>
+        )}
+        {stores && (
+          <div className='project-stores'>
+            {Object.entries(stores).map(([name, link]) => {
+              const Icon = storeIcons[name];
+              return link ? (
+                <a
+                  key={name}
+                  href={link}
+                  target='_blank'
+                  rel='noopener noreferrer'
+                  aria-label={`${title} on ${name}`}
+                >
+                  <Icon />
+                </a>
+              ) : (
+                <span key={name} role='img' aria-label={name}>
+                  <Icon />
+                </span>
+              );
+            })}
+          </div>
         )}
       </div>
     </div>
