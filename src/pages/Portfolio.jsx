@@ -87,10 +87,20 @@ const categories = [
           'Web app for a game studio, built on React and Firebase to link player accounts with its game, ArmHustle.',
       },
       {
-        title: 'ArmHustle',
+        title: 'ArmHustle Website',
         deployedLink: 'https://armhustle.gg',
         description:
           'One-page site for ArmHustle, an arcade arm wrestling roguelike coming to Android, iOS and Steam.',
+      },
+    ],
+  },
+  {
+    label: 'Game Development',
+    projects: [
+      {
+        title: 'ArmHustle',
+        description:
+          'Arcade arm wrestling roguelike that applies mathematical models to graphics and gameplay: lattice math in the pixel art, and Markov chain and Monte Carlo models that tune the difficulty. Built in Unity and C#.',
       },
     ],
   },
