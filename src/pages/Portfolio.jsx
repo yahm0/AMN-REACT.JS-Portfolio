@@ -90,7 +90,7 @@ const categories = [
         title: 'ArmHustle Website',
         deployedLink: 'https://armhustle.gg',
         description:
-          'One-page site for ArmHustle, an arcade arm wrestling roguelike coming to Android, iOS and Steam.',
+          'One-page site for ArmHustle, an arcade arm wrestling roguelike coming to Android and iOS.',
       },
     ],
   },
