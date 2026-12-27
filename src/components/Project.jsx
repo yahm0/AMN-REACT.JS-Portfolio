@@ -1,8 +1,8 @@
 import React from 'react';
-import { FaAndroid, FaApple, FaSteam } from 'react-icons/fa';
+import { FaAndroid, FaApple } from 'react-icons/fa';
 import '../styles/Project.css';
 
-const storeIcons = { Android: FaAndroid, iOS: FaApple, Steam: FaSteam };
+const storeIcons = { Android: FaAndroid, iOS: FaApple };
 
 function Project({
   title,
