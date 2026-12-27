@@ -81,10 +81,10 @@ const categories = [
           'Performance-optimized personal portfolio built with React 18, React Router, and code splitting. Deployed on Netlify.',
       },
       {
-        title: 'Terminal Software Website',
+        title: 'Terminal Software Web App',
         deployedLink: 'https://terminalsoftware.gg',
         description:
-          'Website for Terminal Software, an independent game studio, and its first game, ArmHustle.',
+          'Web app for a game studio, built on React and Firebase to link player accounts with its game, ArmHustle.',
       },
       {
         title: 'ArmHustle',
