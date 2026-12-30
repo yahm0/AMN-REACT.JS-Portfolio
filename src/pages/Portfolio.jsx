@@ -104,6 +104,18 @@ const categories = [
         // Put a store page URL in place of null to turn that emblem into a link.
         stores: { Android: null, iOS: null },
       },
+      {
+        title: 'Axon Terminal',
+        description:
+          "Immersive sim that blends GoldenEye's gunplay with the stealth of Thief. Fight or sneak through levels designed with lattice math. Built in Unity 6 and C#.",
+        stores: { Steam: null, 'itch.io': null },
+      },
+      {
+        title: 'Nine Strange Graves',
+        description:
+          'Tactical RPG with trail survival, set in a retro-futuristic fantasy world. Built in C with GBDK to run on a Game Boy Color cartridge.',
+        stores: { Steam: null, 'itch.io': null },
+      },
     ],
   },
 ];

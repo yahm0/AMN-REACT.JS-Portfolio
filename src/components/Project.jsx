@@ -1,8 +1,13 @@
 import React from 'react';
-import { FaAndroid, FaApple } from 'react-icons/fa';
+import { FaAndroid, FaApple, FaItchIo, FaSteam } from 'react-icons/fa';
 import '../styles/Project.css';
 
-const storeIcons = { Android: FaAndroid, iOS: FaApple };
+const storeIcons = {
+  Android: FaAndroid,
+  iOS: FaApple,
+  Steam: FaSteam,
+  'itch.io': FaItchIo,
+};
 
 function Project({
   title,
